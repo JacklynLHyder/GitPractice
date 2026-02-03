@@ -28,11 +28,16 @@ Alternatively, by clicking on the line in question, and then pressing Ctrl + Ent
 
 # Setup
 
-Let's start our first coding project: 
-
+Creating a repository on GitHub to link this current folder to so that we can have the code we backed up. 
 
 ```{r}
 #Adding a # sign allows to insert a comment within a code block allows for text, and it's another way to remember what a code block does. 
-```
 
-Hello
+#| eval: FALSE
+
+#install.packages("usethis")
+library(usethis)
+use_github(private=TRUE)
+
+sessionInfo()
+```
