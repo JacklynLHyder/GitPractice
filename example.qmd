@@ -3,6 +3,8 @@ title: Example Document
 format: docx
 ---
 
+# Introduction
+
 This is an example Quarto document, that when rendered (previewed) will produce a Word Document output. 
 
 The main advantage of Quarto markdown files is that we can include written explanations in the main portion of the document. 
@@ -20,4 +22,16 @@ Alternatively, you can create a code block directly from your keyboard by adding
 getwd()
 ```
 
-To run code within chunk, click run commands listen on each code block (in this case we will hit Run Cell on the first code block)
+To run code within chunk, click run commands listen on each code block (in this case we will hit Run Cell on the first code block). At which point the run/executed code will appear in the console below. 
+
+Alternatively, by clicking on the line in question, and then pressing Ctrl + Enter you can run that individual line. 
+
+# Setup
+
+Let's start our first coding project: 
+
+
+```{r}
+#Adding a # sign allows to insert a comment within a code block allows for text, and it's another way to remember what a code block does. 
+```
+
